@@ -1,0 +1,12 @@
+{
+  "name": "marketing-landing-pages",
+  "version": "1.0.0",
+  "description": "不動産投資LPコレクション",
+  "scripts": {
+    "dev": "npx http-server -p 3000",
+    "build": "echo 'Static HTML - no build needed'"
+  },
+  "keywords": ["landing-page", "real-estate", "marketing"],
+  "author": "",
+  "license": "MIT"
+}
